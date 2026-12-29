@@ -11,13 +11,13 @@
     <tr>
       <td valign="top">
         <img
-          src="https://githubstudio.sylvenos.com/api/stats?username=PhucHuwu&amp;title=Phuc%20Huwu&amp;theme=dracula&amp;bg=22232e&amp;border=414352&amp;fg=e1e0eb&amp;muted=b9b9ca&amp;accent=fe9595&amp;title_color=f8f8f2&amp;width=360&amp;padding=42&amp;title_size=22&amp;text_scale=115&amp;radius=6&amp;border_width=1.3&amp;layout=grid&amp;columns=3&amp;footer=false&amp;rank=bar&amp;sparkline=true&amp;highlight=stars,contributions,commits&amp;show=repos,stars,forks,followers,following,gists,commits,contributions,prs,issues,reviews,age"
+          src="https://githubstudio.sylvenos.com/api/stats?username=PhucHuwu&amp;title=Phuc%20Huwu&amp;theme=dracula&amp;bg=22232e&amp;border=414352&amp;fg=e1e0eb&amp;muted=b9b9ca&amp;accent=fe9595&amp;title_color=f8f8f2&amp;width=360&amp;padding=42&amp;title_size=22&amp;text_scale=115&amp;radius=6&amp;border_width=1.3&amp;layout=grid&amp;columns=3&amp;footer=false&amp;rank=bar&amp;sparkline=true&amp;show=repos,stars,forks,followers,following,gists,commits,contributions,prs,issues,reviews,age"
           alt="Phuc Huwu’s GitHub stats and six-month contribution chart"
         />
       </td>
       <td valign="top">
         <img
-          src="https://github-readme-stats.tuhidulhossain.com/api/top-langs?username=PhucHuwu&amp;layout=compact&amp;langs_count=20&amp;card_width=360&amp;custom_title=Languages%20across%20public%20repos&amp;theme=dracula&amp;bg_color=22232e&amp;border_color=414352&amp;title_color=f8f8f2&amp;text_color=e1e0eb&amp;disable_animations=true"
+          src="https://github-readme-stats.tuhidulhossain.com/api/top-langs?username=PhucHuwu&amp;layout=compact&amp;langs_count=20&amp;card_width=360&amp;theme=dracula&amp;bg_color=22232e&amp;border_color=414352&amp;title_color=f8f8f2&amp;text_color=e1e0eb&amp;disable_animations=true"
           alt="Languages across public repositories, ranked by code share"
         />
       </td>
