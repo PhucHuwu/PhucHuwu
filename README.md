@@ -7,31 +7,20 @@
 </div>
 
 <div align="center">
-  <table>
-    <tr>
-      <td valign="middle">
-        <img
-          src="https://githubstudio.sylvenos.com/api/stats?username=PhucHuwu&amp;theme=github_dark&amp;bg=0d1117&amp;border=2e343b&amp;layout=grid&amp;columns=3&amp;width=360&amp;footer=false&amp;show=repos,stars,forks,followers,following,gists,commits,contributions,prs,issues,reviews,age"
-          alt="GitHub Stats Card"
-        />
-      </td>
-      <td valign="middle">
-        <img
-          src="https://github-readme-stats.tuhidulhossain.com/api/top-langs?username=PhucHuwu&amp;langs_count=20&amp;layout=compact&amp;theme=github_dark&amp;bg_color=0d1117&amp;border_color=2e343b&amp;card_width=340&amp;disable_animations=true"
-          alt="Top Languages"
-        />
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2" align="center">
-        <img
-          src="https://github-readme-activity-graph.vercel.app/graph?username=PhucHuwu&days=31&hide_border=true&theme=github-dark"
-          width="700"
-          alt="Contribution Graph"
-        />
-      </td>
-    </tr>
-  </table>
+  <p>
+    <img
+      src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=phuchuwu&amp;theme=dracula&amp;animation=stagger&amp;title_color=ffffff&amp;text_color=ffffff&amp;icon_color=ffffff&amp;chart_color=fe9595"
+      width="700"
+      alt="GitHub Profile Details"
+    />
+  </p>
+  <p>
+    <img
+      src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=phuchuwu&amp;theme=dracula&amp;animation=stagger&amp;title_color=ffffff&amp;text_color=ffffff&amp;icon_color=ffffff&amp;chart_color=fe9595"
+      width="700"
+      alt="Top Languages by Repository"
+    />
+  </p>
 </div>
 
 ---
