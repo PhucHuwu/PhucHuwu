@@ -11,19 +11,23 @@
     <tr>
       <td valign="middle">
         <img
-          src="https://ghstats.dev/api/card?username=phuchuwu&hide_border=true&width=500"
+          src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=PhucHuwu&theme=default"
           alt="GitHub Stats Card"
         />
       </td>
       <td valign="middle">
         <img
-          <img src="https://ghstats.dev/api/sparkline?username=phuchuwu&days=90&width=500&height=200&hide_border=true"
-          alt="Contribution Sparkline"
-        />
-        <br />
-        <img 
-          src="https://ghstats.dev/api/langs?username=phuchuwu&hide_border=true&hide_title=true&max_langs=12&layout=horizontal_list&width=500"
+          src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PhucHuwu&theme=default"
           alt="Top Languages"
+        />
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center">
+        <img
+          src="https://github-readme-activity-graph.vercel.app/graph?username=PhucHuwu&days=31&hide_border=true&theme=github-light"
+          width="700"
+          alt="Contribution Graph"
         />
       </td>
     </tr>
