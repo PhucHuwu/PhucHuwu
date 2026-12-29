@@ -11,7 +11,7 @@
     <tr>
       <td valign="middle">
         <img
-          src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=PhucHuwu&theme=github_dark"
+          src="https://githubstudio.sylvenos.com/api/stats?username=PhucHuwu&amp;theme=github_dark&amp;bg=0d1117&amp;border=2e343b&amp;layout=grid&amp;columns=3&amp;width=360&amp;footer=false&amp;show=repos,stars,forks,followers,following,gists,commits,contributions,prs,issues,reviews,age"
           alt="GitHub Stats Card"
         />
       </td>
