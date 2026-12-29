@@ -17,7 +17,7 @@
       </td>
       <td valign="middle">
         <img
-          src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PhucHuwu&theme=github_dark"
+          src="https://github-readme-stats.tuhidulhossain.com/api/top-langs?username=PhucHuwu&amp;langs_count=20&amp;layout=compact&amp;theme=github_dark&amp;bg_color=0d1117&amp;border_color=2e343b&amp;card_width=340&amp;disable_animations=true"
           alt="Top Languages"
         />
       </td>
