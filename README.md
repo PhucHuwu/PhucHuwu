@@ -10,14 +10,12 @@
   <p>
     <img
       src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=phuchuwu&amp;theme=dracula&amp;animation=stagger&amp;title_color=ffffff&amp;text_color=ffffff&amp;icon_color=ffffff&amp;chart_color=fe9595"
-      width="700"
       alt="GitHub Profile Details"
     />
   </p>
   <p>
     <img
       src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=phuchuwu&amp;theme=dracula&amp;animation=stagger&amp;title_color=ffffff&amp;text_color=ffffff&amp;icon_color=ffffff&amp;chart_color=fe9595"
-      width="700"
       alt="Top Languages by Repository"
     />
   </p>
