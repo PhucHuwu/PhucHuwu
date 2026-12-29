@@ -9,14 +9,14 @@
 <div align="center">
   <p>
     <img
-      src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=phuchuwu&amp;theme=dracula&amp;animation=stagger&amp;title_color=ffffff&amp;text_color=ffffff&amp;icon_color=ffffff&amp;chart_color=fe9595"
+      src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PhucHuwu&amp;name=Phuc%20Huwu&amp;theme=dracula&amp;animation=stagger&amp;bg_color=22232e&amp;border_color=414352&amp;title_color=f8f8f2&amp;text_color=e1e0eb&amp;icon_color=fe9595&amp;chart_color=fe9595"
       alt="GitHub Profile Details"
     />
   </p>
   <p>
     <img
-      src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=phuchuwu&amp;theme=dracula&amp;animation=stagger&amp;title_color=ffffff&amp;text_color=ffffff&amp;icon_color=ffffff&amp;chart_color=fe9595"
-      alt="Top Languages by Repository"
+      src="https://github-readme-stats.tuhidulhossain.com/api/top-langs?username=PhucHuwu&amp;layout=compact&amp;langs_count=20&amp;card_width=700&amp;custom_title=Languages%20across%20public%20repos&amp;theme=dracula&amp;bg_color=22232e&amp;border_color=414352&amp;title_color=f8f8f2&amp;text_color=e1e0eb&amp;disable_animations=true"
+      alt="Languages across public repositories, ranked by code share"
     />
   </p>
 </div>
