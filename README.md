@@ -11,13 +11,13 @@
     <tr>
       <td valign="middle">
         <img
-          src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=PhucHuwu&theme=default"
+          src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=PhucHuwu&theme=github_dark"
           alt="GitHub Stats Card"
         />
       </td>
       <td valign="middle">
         <img
-          src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PhucHuwu&theme=default"
+          src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PhucHuwu&theme=github_dark"
           alt="Top Languages"
         />
       </td>
@@ -25,7 +25,7 @@
     <tr>
       <td colspan="2" align="center">
         <img
-          src="https://github-readme-activity-graph.vercel.app/graph?username=PhucHuwu&days=31&hide_border=true&theme=github-light"
+          src="https://github-readme-activity-graph.vercel.app/graph?username=PhucHuwu&days=31&hide_border=true&theme=github-dark"
           width="700"
           alt="Contribution Graph"
         />
